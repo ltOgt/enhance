@@ -1,0 +1,12 @@
+# SwiftPM
+.build/
+.swiftpm/
+
+# App bundle output
+dist/
+
+# macOS
+.DS_Store
+
+# Raw screen recordings (the gif is committed instead)
+*.mov
